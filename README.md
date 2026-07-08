@@ -1,4 +1,4 @@
-# PowerJob Git container build proof
+# Container Template Sample
 
-marker: `PJ_GIT_BUILD_RCE_20260708_VERIFY`
+marker: `PJ_BUILD_CHECK_20260708_VERIFY`
 
